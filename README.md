@@ -1,11 +1,8 @@
-# 失联安全签到 DeadManSwitch-SafetyCheckin
+<img src=".github/cover.svg" width="100%" alt="Dead Man Switch — CloudBase  /  SMTP" />
 
-> 基于**微信小程序云开发（CloudBase）**的「死亡开关 / Dead Man's Switch」安全签到工具。
-> 每天一次签到报平安；若你突然失联，系统自动通过**邮件**通知你信任的紧急联系人。
+**Dead Man Switch**　微信小程序签到演示。超时后通过邮件提醒，满足预警条件时通知紧急联系人。仅供演示，不能用于紧急救援。
 
-![Type](https://img.shields.io/badge/%E7%94%A8%E9%80%94-%E4%BB%85%E9%99%90%E5%AD%A6%E4%B9%A0%E6%BC%94%E7%A4%BA-red) ![Platform](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F-07C160) ![Backend](https://img.shields.io/badge/%E5%90%8E%E7%AB%AF-%E5%BE%AE%E4%BF%A1%E4%BA%91%E5%BC%80%E5%8F%91CloudBase-blue) ![Mail](https://img.shields.io/badge/%E9%82%B5%E4%BB%B6-nodemailer-green)
-
----
+[免责声明](#️-免责声明务必先阅读)　·　[部署](#四部署步骤总览)　·　[功能](#二功能说明)
 
 ## ⚠️ 免责声明（务必先阅读）
 
